@@ -24,7 +24,7 @@
   <main class="container">
     <h1>تواصل معي</h1>
 
-    <form method="get">
+    <form id="contact-form" novalidate>
       <p>
         <label for="name">الاسم</label>
         <input type="text" id="name" name="name" required>
@@ -43,14 +43,16 @@
       </p>
       <p>
         <label for="message">رسالتك</label>
-        <textarea id="message" name="message" rows="4" minlength="20"></textarea>
+        <textarea id="message" name="message" rows="4" minlength="10"></textarea>
       </p>
       <button type="submit">إرسال</button>
     </form>
+    <p id="form-status" aria-live="polite"></p>
   </main>
 
   <footer class="site-footer container">
     <p>© غالي</p>
   </footer>
+  <script type="module" src="js/contact.js"></script>
 </body>
 </html>

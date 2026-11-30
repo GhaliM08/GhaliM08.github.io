@@ -16,6 +16,12 @@
 ├── projects.html
 ├── contact.html
 ├── style.css
+├── js/
+│   ├── api.js
+│   ├── render.js
+│   ├── home.js
+│   ├── projects.js
+│   └── contact.js
 └── images/
     ├── me.jpg
     └── project-1.jpg
