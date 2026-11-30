@@ -11,9 +11,11 @@ const submitButton = form.querySelector("button[type='submit']");
 form.addEventListener("submit", async (event) => {
   event.preventDefault();
 
-  const name = nameInput.value.trim();
-  const email = emailInput.value.trim();
-  const message = messageInput.value.trim();
+  const data = new FormData(form);
+  const name = String(data.get("name") ?? "").trim();
+  const email = String(data.get("email") ?? "").trim();
+  const reason = String(data.get("reason") ?? "");
+  const message = String(data.get("message") ?? "").trim();
 
   if (name === "") {
     setStatus(status, "الاسم مطلوب.");
@@ -36,7 +38,7 @@ form.addEventListener("submit", async (event) => {
 
   try {
     await postMessage({
-      title: form.reason.value,
+      title: reason,
       body: message,
       name,
       email,
