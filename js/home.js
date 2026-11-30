@@ -1,4 +1,3 @@
-// صفحة عنّي: بطاقة الحساب من GitHub
 import { fetchUser } from "./api.js";
 import { createUserCard, setStatus, describeError } from "./render.js";
 

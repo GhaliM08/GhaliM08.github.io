@@ -1,4 +1,3 @@
-// صفحة التواصل: إرسال النموذج بـ JavaScript بدل ما تنتقل الصفحة
 import { postMessage } from "./api.js";
 import { setStatus } from "./render.js";
 

@@ -1,17 +1,13 @@
-// كل الطلبات هنا فقط. هذا الملف ما يلمس الصفحة أبدًا.
-
-// اسم حسابك في GitHub: مكتوب في هذا المكان فقط.
 export const USERNAME = "GhaliM08";
 
 const GITHUB_API = "https://api.github.com";
 const POSTS_API = "https://jsonplaceholder.typicode.com/posts";
 
-// خطأ له نوع واضح، ليعرف ملف الصفحة وش يعرض للمستخدم.
 export class ApiError extends Error {
   constructor(kind, message) {
     super(message);
     this.name = "ApiError";
-    this.kind = kind; // "not-found" | "rate-limit" | "network" | "unknown"
+    this.kind = kind; 
   }
 }
 
@@ -47,7 +43,6 @@ export function fetchRepos() {
   return getJson(`${GITHUB_API}/users/${USERNAME}/repos?per_page=100&sort=updated`);
 }
 
-// إرسال رسالة التواصل بصيغة JSON. JSONPlaceholder ما يحفظ الرسالة فعلًا.
 export async function postMessage(data) {
   let response;
   try {

@@ -1,6 +1,3 @@
-// بناء العناصر من البيانات بـ createElement، والنصوص كلها بـ textContent.
-
-// بطاقة الحساب في صفحة عنّي
 export function createUserCard(user) {
   const card = document.createElement("div");
   card.className = "github-card";
@@ -41,7 +38,6 @@ function createStat(label, value) {
   return item;
 }
 
-// بطاقة مستودع في صفحة مشاريعي، بنفس كلاس بطاقات المشاريع
 export function createRepoCard(repo) {
   const card = document.createElement("article");
 
@@ -65,12 +61,9 @@ export function createRepoCard(repo) {
   return card;
 }
 
-// رسالة الحالة (تحميل، خطأ، نجاح...). تُكتب في الفقرة اللي فيها aria-live.
 export function setStatus(element, text) {
   element.textContent = text;
 }
-
-// تحويل خطأ الطلب إلى رسالة عربية للمستخدم
 export function describeError(error) {
   switch (error.kind) {
     case "not-found":

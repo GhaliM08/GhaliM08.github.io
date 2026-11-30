@@ -1,8 +1,6 @@
-// صفحة مشاريعي: مستودعات GitHub
 import { fetchRepos } from "./api.js";
 import { createRepoCard, setStatus, describeError } from "./render.js";
 
-// أسماء المستودعات اللي تبغى تعرضها. إذا كانت فاضية، أو ما طابق ولا اسم، تعرض أحدث 5.
 const FEATURED = [];
 
 const status = document.querySelector("#projects-status");
